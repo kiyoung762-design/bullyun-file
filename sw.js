@@ -3,7 +3,7 @@
  * - data/videos.json 은 네트워크 우선: 새 목록을 먼저 받고, 네트워크가 없을 때만 마지막 목록을 쓴다.
  * - 유튜브 영상(iframe)·썸네일은 캐시하지 않는다. 원본은 항상 유튜브에서 직접 재생된다.
  */
-const CACHE_NAME = 'bullyun-file-v1'; // v1: 불륜썰 첫 배포 — 사이다 썰·변호사 상담·드라마 요약·현실 고민 76편 · 쿠팡 파트너스(AF1925764) 한 줄 배너 · 자사 앱 6개 크로스 광고 · 상단 로그인 없음
+const CACHE_NAME = 'bullyun-file-v2'; // v2: 2026-12-26 — 표지 쌈빡 업그레이드(와인·골드 드라마 매거진 일러스트 + 매거진 타이포 + og-cover.jpg) · v1: 불륜썰 첫 배포 — 사이다 썰·변호사 상담·드라마 요약·현실 고민 76편 · 쿠팡 파트너스(AF1925764) 한 줄 배너 · 자사 앱 6개 크로스 광고 · 상단 로그인 없음
 const SHELL = [
   './',
   './index.html',
@@ -13,7 +13,7 @@ const SHELL = [
   './icon-512.png',
   './apple-touch-icon.png',
   './favicon-32.png',
-  './splash.webp',
+  './splash.webp?v=2',
   './icons/ad-geupddong.png',
   './icons/ad-seosikwang.png',
   './icons/ad-simjangon.png',
